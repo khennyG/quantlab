@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 440" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="440" fill="#12101d" rx="14"/>
+<text x="46" y="52" fill="#e9e6f7" font-size="21" font-weight="bold">which layers can take the hit</text>
+<text x="46" y="74" fill="#8b86a8" font-size="12.5" font-family="Georgia, serif" font-style="italic">quantize ONE transformer block to 3 bits (group-128 RTN), leave the other eleven in fp32, measure the damage alone</text>
+<line x1="151" y1="310" x2="151" y2="172" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="151" y="160" fill="#f87171" font-size="11" text-anchor="middle">28.3</text>
+<text x="151" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L0</text>
+<line x1="234" y1="310" x2="234" y2="181" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="234" y="169" fill="#f87171" font-size="11" text-anchor="middle">28.2</text>
+<text x="234" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L1</text>
+<line x1="316" y1="310" x2="316" y2="155" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="316" y="143" fill="#f87171" font-size="11" text-anchor="middle">28.6</text>
+<text x="316" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L2</text>
+<line x1="399" y1="310" x2="399" y2="178" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="399" y="166" fill="#f87171" font-size="11" text-anchor="middle">28.2</text>
+<text x="399" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L3</text>
+<line x1="481" y1="310" x2="481" y2="134" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="481" y="122" fill="#f87171" font-size="11" text-anchor="middle">29.0</text>
+<text x="481" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L4</text>
+<line x1="564" y1="310" x2="564" y2="116" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="564" y="104" fill="#f87171" font-size="11" text-anchor="middle">29.4</text>
+<text x="564" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L5</text>
+<line x1="646" y1="310" x2="646" y2="179" stroke="#f87171" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="646" y="167" fill="#f87171" font-size="11" text-anchor="middle">28.2</text>
+<text x="646" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L6</text>
+<line x1="729" y1="310" x2="729" y2="201" stroke="#fb923c" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="729" y="189" fill="#fb923c" font-size="11" text-anchor="middle">27.8</text>
+<text x="729" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L7</text>
+<line x1="811" y1="310" x2="811" y2="205" stroke="#fb923c" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="811" y="193" fill="#fb923c" font-size="11" text-anchor="middle">27.7</text>
+<text x="811" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L8</text>
+<line x1="894" y1="310" x2="894" y2="220" stroke="#fb923c" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="894" y="208" fill="#fb923c" font-size="11" text-anchor="middle">27.4</text>
+<text x="894" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L9</text>
+<line x1="976" y1="310" x2="976" y2="217" stroke="#fb923c" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="976" y="205" fill="#fb923c" font-size="11" text-anchor="middle">27.5</text>
+<text x="976" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L10</text>
+<line x1="1059" y1="310" x2="1059" y2="204" stroke="#fb923c" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="1059" y="192" fill="#fb923c" font-size="11" text-anchor="middle">27.7</text>
+<text x="1059" y="332" fill="#e9e6f7" font-size="11.5" text-anchor="middle">L11</text>
+<line x1="100" y1="312" x2="1110" y2="312" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="1110" y="346" fill="#fbbf24" font-size="10.5" text-anchor="end">floor = fp32 baseline 26.205</text>
+<text x="110" y="404" fill="#8b86a8" font-size="10.5" font-family="Georgia, serif" font-style="italic">the damage is spread thin: even the worst block alone (L5) costs only 12% over baseline. the cliff is a team effort, but the mid-stack (L4-L6) is roughly twice as sensitive as the late blocks</text>
+</svg>

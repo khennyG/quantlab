@@ -1,0 +1,43 @@
+calibrating...
+/Users/macbookpro/Desktop/ml/quantlab/.venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (876056 > 1024). Running this sequence through the model will result in indexing errors
+/Users/macbookpro/Desktop/ml/quantlab/.venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_g128_4', 'ppl': 28.48, 's': 161.3}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_g128_3', 'ppl': 112.306, 's': 156.4}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_g128_2', 'ppl': 17835.316, 's': 145.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_search_4', 'ppl': 30.806, 'alpha_hist': {0.0: 1, 0.25: 45, 0.5: 2}, 's': 149.0}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_search_3', 'ppl': 143.181, 'alpha_hist': {0.0: 3, 0.25: 40, 0.5: 5}, 's': 161.9}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_search_2', 'ppl': 217724.168, 'alpha_hist': {0.25: 9, 0.5: 32, 0.75: 1, 0.0: 6}, 's': 144.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_0_only_3bit', 'ppl': 28.319, 's': 134.5}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_1_only_3bit', 'ppl': 28.158, 's': 137.6}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_2_only_3bit', 'ppl': 28.634, 's': 136.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_3_only_3bit', 'ppl': 28.209, 's': 142.8}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_4_only_3bit', 'ppl': 29.031, 's': 141.0}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_5_only_3bit', 'ppl': 29.361, 's': 150.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_6_only_3bit', 'ppl': 28.197, 's': 132.3}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_7_only_3bit', 'ppl': 27.791, 's': 139.4}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_8_only_3bit', 'ppl': 27.711, 's': 136.1}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_9_only_3bit', 'ppl': 27.426, 's': 133.1}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_10_only_3bit', 'ppl': 27.492, 's': 128.4}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'block_11_only_3bit', 'ppl': 27.731, 's': 131.8}
+round two complete

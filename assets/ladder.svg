@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 522" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="522" fill="#12101d" rx="14"/>
+<text x="46" y="52" fill="#e9e6f7" font-size="21" font-weight="bold">climbing down the 3-bit cliff</text>
+<text x="46" y="74" fill="#8b86a8" font-size="12.5" font-family="Georgia, serif" font-style="italic">each rung is one idea added; perplexity is the fall arrester (fp32 floor: 26.205)</text>
+<text x="444" y="133" fill="#e9e6f7" font-size="12.5" text-anchor="end">rtn_pertensor_4</text>
+<text x="444" y="150" fill="#8b86a8" font-size="10.5" text-anchor="end">one scale for a whole tensor (and a bit MORE)</text>
+<line x1="460" y1="128" x2="1080" y2="128" stroke="#f472b6" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="1094" y="133" fill="#f472b6" font-size="13" font-weight="bold">9,626</text>
+<text x="444" y="195" fill="#e9e6f7" font-size="12.5" text-anchor="end">rtn_perchannel_3</text>
+<text x="444" y="212" fill="#8b86a8" font-size="10.5" text-anchor="end">a scale per output channel</text>
+<line x1="460" y1="190" x2="940" y2="190" stroke="#fb923c" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="954" y="195" fill="#fb923c" font-size="13" font-weight="bold">2,482</text>
+<text x="444" y="257" fill="#e9e6f7" font-size="12.5" text-anchor="end">gptq_3</text>
+<text x="444" y="274" fill="#8b86a8" font-size="10.5" text-anchor="end">rounding order made to compensate</text>
+<line x1="460" y1="252" x2="776" y2="252" stroke="#fb923c" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="790" y="257" fill="#fb923c" font-size="13" font-weight="bold">504</text>
+<text x="444" y="319" fill="#e9e6f7" font-size="12.5" text-anchor="end">rtn_group128_3</text>
+<text x="444" y="336" fill="#8b86a8" font-size="10.5" text-anchor="end">a scale per 128 weights</text>
+<line x1="460" y1="314" x2="672" y2="314" stroke="#fb923c" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="686" y="319" fill="#fb923c" font-size="13" font-weight="bold">183</text>
+<text x="444" y="381" fill="#e9e6f7" font-size="12.5" text-anchor="end">awq_search_3</text>
+<text x="444" y="398" fill="#8b86a8" font-size="10.5" text-anchor="end">group scales tilted toward loud activations</text>
+<line x1="460" y1="376" x2="647" y2="376" stroke="#a78bfa" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="661" y="381" fill="#a78bfa" font-size="13" font-weight="bold">143</text>
+<text x="444" y="443" fill="#e9e6f7" font-size="12.5" text-anchor="end">gptq_g128_3</text>
+<text x="444" y="460" fill="#8b86a8" font-size="10.5" text-anchor="end">compensation AND fine scales</text>
+<line x1="460" y1="438" x2="622" y2="438" stroke="#a78bfa" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+<text x="636" y="443" fill="#a78bfa" font-size="13" font-weight="bold">112</text>
+<text x="460" y="492" fill="#8b86a8" font-size="10.5" font-family="Georgia, serif" font-style="italic">bar length is log-perplexity above the fp32 floor: shorter is better</text>
+</svg>

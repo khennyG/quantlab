@@ -1,0 +1,40 @@
+/Users/macbookpro/Desktop/ml/quantlab/.venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'fp32', 'ppl': 26.205, 'eval_tokens': 31184, 's': 169.9}
+calibrating (32 x 512 tokens, hooks on every Conv1D)...
+/Users/macbookpro/Desktop/ml/quantlab/.venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (876056 > 1024). Running this sequence through the model will result in indexing errors
+calibration done in 89s
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_pertensor_8', 'ppl': 29.758, 'quant_s': 1.4, 's': 161.4}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_pertensor_4', 'ppl': 9625.514, 'quant_s': 0.8, 's': 168.9}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_perchannel_8', 'ppl': 26.19, 'quant_s': 0.7, 's': 145.8}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_perchannel_4', 'ppl': 42.35, 'quant_s': 0.5, 's': 144.1}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_perchannel_3', 'ppl': 2481.795, 'quant_s': 0.6, 's': 133.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_perchannel_2', 'ppl': 6787.454, 'quant_s': 0.6, 's': 136.0}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_group128_4', 'ppl': 31.634, 'quant_s': 0.8, 's': 132.9}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_group128_3', 'ppl': 183.294, 'quant_s': 0.5, 's': 140.9}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'rtn_group128_2', 'ppl': 18855.158, 'quant_s': 1.0, 's': 154.5}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_4', 'ppl': 32.912, 'quant_s': 23.7, 's': 168.1}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_3', 'ppl': 503.904, 'quant_s': 22.5, 's': 183.2}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'gptq_2', 'ppl': 48597.755, 'quant_s': 21.8, 's': 153.8}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_g128_4', 'ppl': 33.607, 'quant_s': 0.7, 's': 154.8}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_g128_3', 'ppl': 244.788, 'quant_s': 1.0, 's': 154.7}
+Token indices sequence length is longer than the specified maximum sequence length for this model (31245 > 1024). Running this sequence through the model will result in indexing errors
+{'config': 'awq_g128_2', 'ppl': 177559.82, 'quant_s': 0.7, 's': 143.7}
+grid complete

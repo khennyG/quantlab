@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantlab"
+version = "0.1.0"
+description = "Post-training quantization from the papers: RTN, GPTQ, and AWQ on GPT-2, with 34 measured configurations and the confound that almost fooled me"
+authors = [{ name = "Kenny Obidele" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "transformers"]
+
+[tool.setuptools]
+packages = ["quantlab"]

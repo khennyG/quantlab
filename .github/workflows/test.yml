@@ -1,0 +1,16 @@
+name: quantization invariants
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install numpy torch --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Algorithm suite (RTN bounds, GPTQ beats RTN on outputs, AWQ saliency)
+        run: python tests/test_quant.py
