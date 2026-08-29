@@ -2,8 +2,9 @@
 
 Post-training quantization implemented from the papers, not imported: round-
 to-nearest at every scale granularity, GPTQ with the full Hessian machinery
-(Frantar et al. 2022), and AWQ-style activation-aware scaling with per-layer
-search (Lin et al. 2023). All of it applied to GPT-2, all of it measured on
+([Frantar et al. 2022, arXiv:2210.17323](https://arxiv.org/abs/2210.17323)),
+and AWQ-style activation-aware scaling with per-layer search
+([Lin et al. 2023, arXiv:2306.00978](https://arxiv.org/abs/2306.00978)). All of it applied to GPT-2, all of it measured on
 one fixed wikitext-2 protocol, 34 full evaluations, including the configs
 that failed and the comparison I got wrong the first time.
 
